@@ -226,34 +226,19 @@
 3. **ขนาดกลุ่มตัวอย่างที่ไม่เท่ากันในบางตัวแปร:** ตัวแปร `CALC` มีกลุ่ม `Frequently / Always` เพียง 71 ราย และ `FAF > 2` มี 193 ราย ซึ่งอาจได้รับอิทธิพลจากปัจจัยอื่นร่วมด้วย
 
 ### แนวทางการต่อยอด (Future Work)
-* **การต่อยอดสู่โมเดลพยากรณ์ (Predictive Modeling สำหรับวิชา DS514/515):** สามารถนำชุดข้อมูลเดียวกันไปพัฒนาโมเดล Classification (เช่น Logistic Regression, Decision Tree, Random Forest) เพื่อทำนายความเสี่ยงภาวะโรคอ้วน **โดยตัดคอลัมน์ `Weight`, `Height` และ `BMI` ออกจากการฝึกสอนโมเดลเพื่อป้องกัน Data Leakage**
+* **การต่อยอดสู่โมเดลพยากรณ์ (Predictive Modeling):** สามารถนำชุดข้อมูลเดียวกันไปพัฒนาโมเดล Classification (เช่น Logistic Regression, Decision Tree, Random Forest) เพื่อทำนายความเสี่ยงภาวะโรคอ้วน **โดยตัดคอลัมน์ `Weight`, `Height` และ `BMI` ออกจากการฝึกสอนโมเดลเพื่อป้องกัน Data Leakage**
 * **การเก็บข้อมูลจริงเพิ่มเติม:** เก็บข้อมูลจากกลุ่มประชากรเป้าหมายจริงในองค์กรหรือสถานศึกษาเพื่อตรวจสอบแนวโน้มซ้ำก่อนขยายผลใช้งานจริง
 
 ---
 
-## 10. เครื่องมือที่ใช้และโครงสร้างไฟล์ (Tools & Repository Structure)
+## 10. เครื่องมือที่ใช้ (Tools)
 
 ### เครื่องมือและไลบรารี (Tools & Libraries)
 * **ภาษาและสภาพแวดล้อม:** Python 3 (Google Colab / Jupyter Notebook)
 * **การจัดการข้อมูล:** `pandas`, `numpy`, `ucimlrepo`
 * **การสร้างภาพข้อมูล:** `matplotlib`, `seaborn`
-
-### โครงสร้าง Repository
-```text
-.
-├── README.md                              # บทความสรุปผลโครงการฉบับสมบูรณ์
-├── DS512_Obesity_EDA_Analysis.ipynb       # โค้ดการวิเคราะห์ข้อมูลเชิงสำรวจ (EDA) ทั้งหมด
-└── images/                                # รูปภาพกราฟที่ส่งออกจาก Notebook เพื่อแสดงผลใน README
-    ├── 01_obesity_overview_bmi.png
-    ├── 02_correlation_heatmap.png
-    ├── 03_family_history.png
-    ├── 04_favc.png
-    ├── 05a_age_kde.png
-    ├── 05b_age_group.png
-    ├── 06_faf.png
-    ├── 07_calc.png
-    └── 08_risk_factors_summary.png
-```
+  
+---
 
 ### วิธีรันโค้ด (How to Run)
 1. เปิดไฟล์ `DS512_Obesity_EDA_Analysis.ipynb` บน **Google Colab** หรือ **Jupyter Notebook**
